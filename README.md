@@ -1,7 +1,7 @@
 <h1 align="center">Hi, I'm Théo 👋</h1>
 <p align="center">
-  <b>Fullstack developer · Paris, France</b><br/>
-  Python backends, React frontends, and the infrastructure that runs them.
+  <b>Agentic Engineer & LLMOps · Paris, France</b><br/>
+  Python & Go backends, React & Vue frontends, and the infrastructure that runs them.
 </p>
 
 <p align="center">
@@ -17,10 +17,7 @@
 
 ## Featured projects
 
-| Project | What it does | Stack |
-| --- | --- | --- |
-| [PROJECT_1](https://github.com/zewcro/PROJECT_1) | TODO: problem solved + result | TODO |
-| [PROJECT_2](https://github.com/zewcro/PROJECT_2) | TODO: problem solved + result | TODO |
+🕵️‍♂️ My best work is behind closed doors 🔐 DM me and I'll tell you more 👀
 
 ## Tech stack
 
