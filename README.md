@@ -30,14 +30,4 @@
 **Infrastructure**<br/>
 <img src="https://skillicons.dev/icons?i=docker,kubernetes,nginx,grafana,linux" alt="Docker, Kubernetes, Nginx, Grafana, Linux"/>
 
-## GitHub activity
 
-<p align="center">
-  <img src="./profile/stats.svg" alt="GitHub stats"/>
-  <img src="./profile/top-langs.svg" alt="Most used languages"/>
-</p>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile/snake-dark.svg"/>
-  <img src="./profile/snake.svg" alt="Contribution graph animation" width="100%"/>
-</picture>
